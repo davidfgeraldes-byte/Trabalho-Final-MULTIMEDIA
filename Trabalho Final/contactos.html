@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <title>VoyageX - Agência de Viagens</title>
+    <meta name="author" content="David Geraldes">
+    <meta name="description"
+        content="VoyageX - Agência de viagens personalizada com os melhores destinos e pacotes turísticos.">
+    <meta name="keywords" content="viagens, turismo, VoyageX, férias, destinos, voos">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href='http://fonts.googleapis.com/css?family=Lato:300,400' rel='stylesheet' type='text/css'>
+    <link href='http://fonts.googleapis.com/css?family=Abel' rel='stylesheet' type='text/css'>
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <link href="css/VoyageX.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="index.html">VoyageX</a>
+        </div>
+        <div class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="destinos.html">Destinos</a></li>
+                <li class="active"><a href="contactos.html">Contactos</a></li>
+                <li><a href="pagamentos.html">Pagamentos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="contact-hero">
+        <div class="hero-overlay">
+            <div class="container text-center">
+                <h1 class="hero-title">FALE CONNOSCO</h1>
+                <div class="hero-divider"></div>
+                <p class="hero-subtitle">Estamos à distância de uma mensagem para tornar a sua viagem de sonho
+                    realidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="container-fluid tpad bpad" style="padding-left: 10%; padding-right: 10%; margin-top: 50px;">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="contact-info-card">
+                    <h2 style="color: #1a2a3a; font-size: 3rem; margin-bottom: 40px; font-weight: bold;">Informações de
+                        Contacto</h2>
+
+                    <div class="contact-item" style="margin-bottom: 30px;">
+                        <p style="font-size: 1.5rem;"><i class="glyphicon glyphicon-map-marker"></i>
+                            <strong>Morada:</strong> Avenida da Liberdade, 123, Lisboa
+                        </p>
+                    </div>
+
+                    <div class="contact-item" style="margin-bottom: 30px;">
+                        <p style="font-size: 1.5rem;"><i class="glyphicon glyphicon-envelope"></i>
+                            <strong>Email:</strong> contacto@voyagex.pt
+                        </p>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.1437602058694!2d-9.148119823439446!3d38.72251345759972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1933777d9aa903%3A0x1139444e0050bc61!2sAv.%20da%20Liberdade%2C%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1700000000000!5m2!1spt-PT!2spt"
+                            width="100%" height="450" style="border:0; border-radius: 15px;" allowfullscreen=""
+                            loading="lazy"></iframe>
+                    </div>
+                    <div class="contact-item" style="margin-top: 20px;">
+                        <p style="font-size: 1.3rem;">
+                            <i class="glyphicon glyphicon-time" style="color: #f39c12; margin-right: 15px;"></i>
+                            <strong>Horário:</strong> Seg - Sex: 09:00 - 18:00
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="contact-form-wrapper">
+                    <h2 style="color: #1a2a3a; font-size: 3rem; margin-bottom: 40px; font-weight: bold;">Envie uma
+                        Mensagem</h2>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" class="form-control input-lg" placeholder="Nome Completo"
+                                style="height: 70px; font-size: 1.4rem;" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control input-lg" placeholder="Email"
+                                style="height: 70px; font-size: 1.4rem;" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="8" placeholder="Em que podemos ajudar?"
+                                style="font-size: 1.4rem;" required></textarea>
+                        </div>
+                        <button type="submit"
+                            onclick="if(this.form.checkValidity()) { alert('Mensagem enviada! Responderemos em breve.'); event.preventDefault(); } else { return true; }"
+                            class="btn btn-voyagex btn-block"
+                            style="padding: 25px; font-size: 1.8rem; font-weight: bold; border-radius: 10px;">
+                            ENVIAR MENSAGEM
+                        </button>
+                    </form>
+                    <div class="social-links-contact">
+                        <p style="margin-top: 20px; color: #1a2a3a; font-weight: bold;">Siga as nossas aventuras:</p>
+
+                        <a href="https://www.instagram.com" target="_blank" class="social-icon-circle">
+                            <img src="IMAGES/icon-insta.png" alt="Instagram" class="social-svg">
+                        </a>
+
+                        <a href="https://www.facebook.com" target="_blank" class="social-icon-circle">
+                            <img src="IMAGES/icon-fb.png" alt="Facebook" class="social-svg">
+                        </a>
+
+                        <a href="https://www.twitter.com" target="_blank" class="social-icon-circle">
+                            <img src="IMAGES/icon-x.png" alt="X" class="social-svg">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+
+    <section class="container-fluid faq-section" style="background-color: #f4f7f9; padding: 80px 10%;">
+        <div class="container">
+            <h2 class="text-center" style="color: #1a2a3a; font-weight: bold; margin-bottom: 50px; font-size: 2.5rem;">
+                Perguntas Frequentes</h2>
+
+            <div class="row">
+                <div class="col-md-6 faq-item">
+                    <h4><i class="glyphicon glyphicon-question-sign"></i> Como posso cancelar a minha reserva?</h4>
+                    <p>Pode cancelar gratuitamente até 48 horas antes da partida através do nosso portal ou contactando
+                        o suporte.</p>
+                </div>
+
+                <div class="col-md-6 faq-item">
+                    <h4><i class="glyphicon glyphicon-question-sign"></i> Aceitam pagamentos em prestações?</h4>
+                    <p>Sim, oferecemos planos flexíveis de pagamento em até 3 vezes sem juros para pacotes premium.</p>
+                </div>
+            </div>
+
+            <div class="row" style="margin-top: 30px;">
+                <div class="col-md-6 faq-item">
+                    <h4><i class="glyphicon glyphicon-question-sign"></i> Onde estão localizados?</h4>
+                    <p>A nossa sede fica na Avenida da Liberdade, 123, em Lisboa, Portugal.</p>
+                </div>
+
+                <div class="col-md-6 faq-item">
+                    <h4><i class="glyphicon glyphicon-question-sign"></i> Os seguros de viagem estão incluídos?</h4>
+                    <p>Todos os nossos pacotes de "Aventura" e "Luxo" já incluem seguro de saúde e cancelamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+
+    <section class="section-pagamentos">
+        <div class="container text-center">
+            <h4 style="color: #1a2a3a; font-weight: bold; margin-bottom: 40px; letter-spacing: 1px;">
+                MÉTODOS DE PAGAMENTO ACEITES
+            </h4>
+
+            <div class="metodos-pagamento">
+                <img src="IMAGES/icon_visa.png" alt="Visa">
+                <img src="IMAGES/icon_mastercard.png" alt="Mastercard">
+                <img src="IMAGES/icon_multibanco.png" alt="Multibanco">
+                <img src="IMAGES/icon_mbway.png" alt="MBWay">
+            </div>
+
+            <div style="margin-top: 50px;">
+                <a href="pagamentos.html" class="btn-custom">
+                    Saber mais sobre Pagamentos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Bar -->
+
+    <section class="faixa-cta">
+        <div class="container text-center">
+            <h3 style="color: white; display: inline-block; margin-right: 20px;">
+                Pronto para viajar? <strong>Explore os nossos destinos.</strong>
+            </h3>
+            <a href="destinos.html" class="btn-custom-animado"
+                style="background-color: #f39c12; color: white; font-weight: bold; border-radius: 5px; padding: 10px 25px;">
+                VER AGORA
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <div class="ftr">
+        <div class="container">
+            <div class="row">
+                <footer>
+                    <div class="pull-left ft_space">
+                        <address>
+                            <h3>VoyageX Agência de Viagens</h3>
+                            Avenida da Liberdade, 123<br>
+                            1250-140 Lisboa, Portugal<br>
+                            <a href="mailto:contacto@voyagex.pt">contacto@voyagex.pt</a><br>
+                            <abbr title="Telefone">T:</abbr> +351 210 000 000
+                        </address>
+                    </div>
+
+                    <div class="pull-right ft_space text-right">
+                        <img class="img-responsive pull-right" src="IMAGES/logo_voyagex.png" alt="VoyageX"
+                            style="max-width: 150px;">
+                        <div class="clearfix"></div>
+                        <p style="margin-top: 10px;">
+                            <a href="http://www.facebook.com" target="_blank">Facebook</a> |
+                            <a href="http://www.instagram.com" target="_blank">Instagram</a> |
+                            <a href="http://www.twitter.com" target="_blank">Twitter</a> |
+                            <a href="contactos.html">Localização</a>
+                        </p>
+                        <p>&copy; 2025 VoyageX - David Fonseca Geraldes nº20250573</p>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
